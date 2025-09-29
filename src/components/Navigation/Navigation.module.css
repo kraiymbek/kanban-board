@@ -1,0 +1,107 @@
+.navbar {
+    background-color: var(--navbar-bg);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navLeft {
+    display: flex;
+    align-items: center;
+}
+
+.navRight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.logo:hover {
+    color: var(--link-hover-color);
+}
+
+.userInfo, .syncInfo {
+    font-size: 14px;
+    color: var(--text-color);
+    min-width: 150px;
+}
+
+.pollingInput {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pollingInput label {
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+.settingsLink {
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.settingsLink:hover {
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+}
+
+.spinner {
+    border: 4px solid var(--border-color);
+    border-top: 4px solid var(--primary-bg);
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .navRight {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .spinner {
+        width: 14px;
+        height: 14px;
+    }
+}

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "1",
+    "title": "Fix login bug",
+    "status": "backlog",
+    "priority": "high",
+    "severity": 3,
+    "createdAt": "2025-07-09T10:00:00Z",
+    "assignee": "alice",
+    "tags": [
+      "auth",
+      "bug"
+    ],
+    "rank": 1
+  },
+  {
+    "id": "2",
+    "title": "Improve dashboard loading",
+    "status": "in_progress",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-07-08T12:00:00Z",
+    "assignee": "bob",
+    "tags": [
+      "performance"
+    ],
+    "rank": 2
+  },
+  {
+    "id": "3",
+    "title": "Add dark mode",
+    "status": "done",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-02T09:30:00Z",
+    "assignee": "carol",
+    "tags": [
+      "ui"
+    ],
+    "rank": 8
+  },
+  {
+    "id": "4",
+    "title": "Implement password reset flow",
+    "status": "backlog",
+    "priority": "high",
+    "severity": 3,
+    "createdAt": "2025-07-06T14:45:00Z",
+    "assignee": "alice",
+    "tags": [
+      "auth",
+      "feature"
+    ],
+    "rank": 4
+  },
+  {
+    "id": "5",
+    "title": "Optimize image loading",
+    "status": "in_progress",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-07-05T16:10:00Z",
+    "assignee": "carol",
+    "tags": [
+      "performance",
+      "ui"
+    ],
+    "rank": 5
+  },
+  {
+    "id": "6",
+    "title": "Add search functionality",
+    "status": "backlog",
+    "priority": "high",
+    "severity": 2,
+    "createdAt": "2025-07-04T08:20:00Z",
+    "assignee": "frank",
+    "tags": [
+      "feature",
+      "search"
+    ],
+    "rank": 6
+  },
+  {
+    "id": "7",
+    "title": "Fix notification dropdown bug",
+    "status": "in_progress",
+    "priority": "high",
+    "severity": 3,
+    "createdAt": "2025-07-03T18:30:00Z",
+    "assignee": "grace",
+    "tags": [
+      "ui",
+      "bug"
+    ],
+    "rank": 7
+  },
+  {
+    "id": "8",
+    "title": "Update dependencies",
+    "status": "done",
+    "priority": "low",
+    "severity": 1,
+    "createdAt": "2025-07-02T11:15:00Z",
+    "assignee": "henry",
+    "tags": [
+      "maintenance"
+    ],
+    "rank": 8
+  },
+  {
+    "id": "9",
+    "title": "Improve accessibility support",
+    "status": "backlog",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-07-01T10:40:00Z",
+    "assignee": "irene",
+    "tags": [
+      "ui",
+      "a11y"
+    ],
+    "rank": 9
+  },
+  {
+    "id": "10",
+    "title": "Refactor user profile component",
+    "status": "in_progress",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-06-30T15:50:00Z",
+    "assignee": "jack",
+    "tags": [
+      "refactor",
+      "ui"
+    ],
+    "rank": 10
+  },
+  {
+    "id": "11",
+    "title": "Fix mobile layout issue",
+    "status": "backlog",
+    "priority": "high",
+    "severity": 3,
+    "createdAt": "2025-06-29T09:25:00Z",
+    "assignee": "kate",
+    "tags": [
+      "ui",
+      "responsive"
+    ],
+    "rank": 11
+  },
+  {
+    "id": "12",
+    "title": "Implement 2FA authentication",
+    "status": "backlog",
+    "priority": "high",
+    "severity": 3,
+    "createdAt": "2025-06-28T13:05:00Z",
+    "assignee": "leo",
+    "tags": [
+      "auth",
+      "security"
+    ],
+    "rank": 12
+  },
+  {
+    "id": "13",
+    "title": "Improve API error handling",
+    "status": "in_progress",
+    "priority": "medium",
+    "severity": 2,
+    "createdAt": "2025-06-27T17:40:00Z",
+    "assignee": "mia",
+    "tags": [
+      "backend",
+      "error"
+    ],
+    "rank": 13
+  }
+]

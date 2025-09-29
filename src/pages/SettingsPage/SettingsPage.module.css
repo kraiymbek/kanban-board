@@ -1,0 +1,64 @@
+.settings {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.settingsTitle {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--text-color);
+    text-align: center;
+}
+
+.settingsSection {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--input-bg);
+}
+
+.sectionTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--link-color);
+    margin-bottom: 15px;
+}
+
+.roleDescription {
+    margin-top: 10px;
+}
+
+.roleDescription p {
+    margin: 5px 0;
+    color: var(--text-color-secondary);
+    line-height: 1.5;
+}
+
+.pollingInput {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .settings {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .buttonGroup {
+        flex-direction: column;
+    }
+}

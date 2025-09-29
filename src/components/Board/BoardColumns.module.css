@@ -1,0 +1,12 @@
+.columns {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .columns {
+        gap: 15px;
+    }
+}
